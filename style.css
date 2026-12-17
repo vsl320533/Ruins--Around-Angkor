@@ -325,3 +325,70 @@ body {
   opacity: 0.92;
   transform: translateY(-1px);
 }
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.slideshow-card,
+.panel {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+  border: 1px solid var(--border-soft);
+}
+
+.header > div,
+.panel-head > div {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.slider-viewport {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+  background: #070b14;
+  overflow: hidden;
+}
+
+.dots-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 12px 6px;
+  width: 100%;
+  min-width: 0;
+}
+
+.controls {
+  padding: 10px 18px 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  width: 100%;
+  min-width: 0;
+}
+
+.ctrl-btn {
+  flex: 0 1 auto;
+  white-space: nowrap;
+}
