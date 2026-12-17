@@ -110,7 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
     console.error("Slide error:", err);
   }
 
-  // 2. ភ្លេងកំដរ (music/audio-1.mp3)
+  // 2. ភ្លេងកំដរ (audiodollar.mp3)
   try {
     const musicBtn = document.getElementById("musicBtn");
     const bgMusic = document.getElementById("bgMusic");
